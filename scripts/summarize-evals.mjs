@@ -59,6 +59,8 @@ const summary = [...byCase].map(([name, runs]) => {
     case: name, runs: runs.length, passed: runs.filter((run) => run.passed).length,
     models: [...new Set(runs.flatMap((run) => run.models))],
     ...Object.fromEntries(['input', 'cacheWrite', 'cacheRead', 'output', 'apiCalls', 'toolCalls', 'cost', 'seconds'].map((key) => [key, stat(key)])),
+    // Failed runs cost money too, so their cost is spread over the successful ones.
+    costPerSuccess: runs.reduce((total, run) => total + run.cost, 0) / runs.filter((run) => run.passed).length,
     skillsPerRun: runs.map((run) => run.skills),
     problems: runs.flatMap((run, i) => (run.passed ? [] : [`run ${i + 1}: ${run.error ?? run.failed.join(', ')}`])),
   };
@@ -70,7 +72,7 @@ else {
   for (const s of summary) {
     console.log(`\n${s.case}: ${s.passed}/${s.runs} passed · ${s.models.join(', ')}`);
     for (const key of ['input', 'cacheWrite', 'cacheRead', 'output', 'apiCalls', 'toolCalls', 'seconds']) console.log(`  ${key.padEnd(11)}${show(s[key])}`);
-    console.log(`  ${'cost $'.padEnd(11)}${show(s.cost, 3)}\n  skills     ${s.skillsPerRun.map((list) => list.length).join(', ')} per run`);
+    console.log(`  ${'cost $'.padEnd(11)}${show(s.cost, 3)}\n  per success ${s.costPerSuccess.toFixed(3)}\n  skills     ${s.skillsPerRun.map((list) => list.length).join(', ')} per run`);
     for (const problem of s.problems) console.log(`  ✗ ${problem}`);
   }
 }
