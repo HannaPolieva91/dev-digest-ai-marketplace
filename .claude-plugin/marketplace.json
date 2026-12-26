@@ -1,26 +1,46 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "dev-digest-ai-marketplace",
-  "description": "Reusable Claude Code plugins for spec-driven engineering.",
+  "name": "dev-digest-ai-marketplace-stable",
+  "description": "Reusable Claude Code plugins for spec-driven engineering. Stable channel: every plugin is pinned to a commit.",
   "owner": {
     "name": "AI Engineering"
   },
   "plugins": [
     {
       "name": "engineering-paved-path",
-      "source": "./plugins/engineering-paved-path"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace.git",
+        "path": "plugins/engineering-paved-path",
+        "sha": "8c28f21baee9ebd8b07262588a017d86f033b32b"
+      }
     },
     {
       "name": "research-tools",
-      "source": "./plugins/research-tools"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace.git",
+        "path": "plugins/research-tools",
+        "sha": "8c28f21baee9ebd8b07262588a017d86f033b32b"
+      }
     },
     {
       "name": "architecture-review",
-      "source": "./plugins/architecture-review"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace.git",
+        "path": "plugins/architecture-review",
+        "sha": "8c28f21baee9ebd8b07262588a017d86f033b32b"
+      }
     },
     {
       "name": "sdd-engineering",
-      "source": "./plugins/sdd-engineering"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace.git",
+        "path": "plugins/sdd-engineering",
+        "sha": "8c28f21baee9ebd8b07262588a017d86f033b32b"
+      }
     }
   ]
 }
