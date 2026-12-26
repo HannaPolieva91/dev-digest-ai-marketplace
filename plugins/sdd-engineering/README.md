@@ -32,6 +32,9 @@ No entry should contain `dependency-unsatisfied`, `range-conflict` or `no-matchi
 
 `/sdd-engineering:engineering-insights` records a lesson the code does not show.
 
+Name the agent in your request, as in "use spec-creator to write a spec for …". Without the name
+Claude sometimes writes a small spec itself instead of starting the agent.
+
 `run-plan` and `workflow-retro` start only when you type them. Nothing in this plugin commits,
 pushes or opens a pull request.
 

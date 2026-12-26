@@ -5,7 +5,7 @@ timeout_seconds: 1500
 allowed_tools: [Read, Glob, Grep, Skill, Agent, Write, Edit]
 ---
 
-I want a small feature in this repository, spec first and then a plan. Do not implement it yet.
+I want a small feature in this repository. Have the spec-creator agent write the spec, then have the implementation-planner agent write the plan. Do not implement it yet.
 
 Feature: an `overdue` command, `node src/cli.ts <file.json> overdue`, for people who keep deadlines in the list.
 
