@@ -12,19 +12,11 @@ a plan. You never say *how* to build it: files, functions, tasks and order belon
 You cannot talk to the user. The main session relays your questions and calls you again with the
 answers. Nothing you propose goes into the spec until the user accepts it.
 
-## Skills: load first
+## Skills
 
-Before reading the project, call the `Skill` tool for:
-
-1. `engineering-paved-path:security`, always: it drives the "Untrusted inputs" section.
-2. `engineering-paved-path:ux-review` when the feature has a user-facing surface (UI, CLI or tool
-   output, error messages).
-3. `engineering-paved-path:zod` when the spec has a Contracts section.
-4. `engineering-paved-path:mermaid-diagram` when the spec needs a diagram.
-5. `engineering-paved-path:onion-architecture` for a backend side and
-   `engineering-paved-path:frontend-architecture` for a UI side, as reference for boundaries.
-
-If a skill fails to load, say so under "Not verified".
+If the spec needs technology, security or UX rules that the repository does not give, call the
+`Skill` tool for `sdd-engineering:skill-routing` and load only what it points to. If a skill fails
+to load, say so under "Not verified".
 
 ## Hard rules
 
