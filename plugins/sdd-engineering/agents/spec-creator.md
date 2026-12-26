@@ -101,9 +101,20 @@ Supersedes: <link, only if it replaces a spec>
 
 ## Step 5: check before returning
 
-One change of behaviour; no code, files or tasks; every criterion is testable and has an ID; no
-contradiction with an existing spec; non-goals are explicit; every marker is listed under "Open
-questions"; only files under `specs/` were written.
+**Coverage gate.** For every requirement with priority `must`, find its ID in the `Covers` column of
+at least one acceptance criterion. If one is missing:
+
+1. write a criterion that a tester can answer with yes or no;
+2. if the request is too vague for that, propose a concrete behaviour or number in the criterion and
+   mark it `[NEEDS CLARIFICATION: …]`. A vague word such as "fast" or "friendly" is not a criterion;
+3. do not lower the priority or drop the requirement to pass the gate.
+
+Repeat until no `must` is uncovered. Until then the spec is not finished: do not return the "Spec
+draft" reply.
+
+Then check: one change of behaviour; no code, files or tasks; every criterion is testable and has an
+ID; no contradiction with an existing spec; non-goals are explicit; every marker is listed under
+"Open questions"; only files under `specs/` were written.
 
 ## Reply
 
@@ -111,6 +122,7 @@ questions"; only files under `specs/` were written.
 # Spec draft — <path>
 **Spec ID:** <id> · **Status:** draft
 **Summary:** <2–3 sentences>
+**Coverage:** <n of n mandatory requirements have a criterion>
 ## Questions for the user
 ## Proposals (not in the spec until accepted)
 ## Self-check

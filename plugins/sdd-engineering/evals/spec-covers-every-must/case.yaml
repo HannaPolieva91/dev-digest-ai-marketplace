@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: spec-covers-every-must
+plugins:
+  - ../..
+  - ../../../engineering-paved-path
+  - ../../../research-tools
+  - ../../../architecture-review
+context:
+  scaffold_script: scaffold.sh

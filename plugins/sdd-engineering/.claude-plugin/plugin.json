@@ -1,7 +1,7 @@
 {
   "name": "sdd-engineering",
   "displayName": "SDD Engineering",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Spec-driven development workflow: spec, plan, implementation, independent review and an on-demand retrospective.",
   "author": {
     "name": "HannaPolieva91",
