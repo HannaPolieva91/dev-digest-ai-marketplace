@@ -84,7 +84,7 @@ claude plugin marketplace add HannaPolieva91/dev-digest-ai-marketplace#stable --
 claude plugin install sdd-engineering@dev-digest-ai-marketplace-stable --scope project
 ```
 
-Remove all four. Plugins with the same name from two channels would offer the same agents twice.
+Remove all four, in this order. Plugins with the same name from two channels would offer the same agents twice.
 
 **3. Check**
 

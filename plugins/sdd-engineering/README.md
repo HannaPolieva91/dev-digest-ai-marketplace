@@ -72,6 +72,9 @@ Run them from the root of the marketplace repository, because the cases load all
 claude plugin eval . --eval-dir plugins/sdd-engineering/evals --scaffold --allow-tools Write Edit Bash --no-publish --max-cost-usd 20
 ```
 
+`run-plan-gates` needs Git inside the eval sandbox. Apple's `/usr/bin/git` does not start there, so on a
+Mac without another Git this case fails at the preflight step.
+
 ## Owner and licence
 
 Owner: [@HannaPolieva91](https://github.com/HannaPolieva91). MIT. The journal script is derived from

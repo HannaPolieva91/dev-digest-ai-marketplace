@@ -41,6 +41,11 @@ repository's folders), local settings, specs, plans and lessons.
 | A script next to a `SKILL.md` | `${CLAUDE_SKILL_DIR}/scripts/…` |
 | A file of the user's project | A path relative to the project root |
 
+An agent that reads a separate file from the plugin folder makes Claude Code ask the user for
+permission, because the file is outside the project. Text in `SKILL.md` has no such cost. So put rules
+that every run needs into a skill body, and keep separate files for long, rarely needed detail. Do not
+solve it with `allowed-tools: Read`: that lifts the question for every file on the machine.
+
 Quote the first two in shell commands: the installation folder can contain spaces. An installed
 plugin runs from a cache folder, so a path relative to this repository does not work.
 

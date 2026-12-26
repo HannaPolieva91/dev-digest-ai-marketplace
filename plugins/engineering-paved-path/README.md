@@ -31,6 +31,15 @@ claude plugin install engineering-paved-path@dev-digest-ai-marketplace --scope p
 
 Rules in your repository's `CLAUDE.md` or `AGENTS.md` win over these skills.
 
+## Permission to read the rule files
+
+Some skills keep long rules in separate files. Claude Code asks before it reads them, because they are
+outside your project. To allow only these files, add this to your settings:
+
+```json
+{ "permissions": { "allow": ["Read(~/.claude/plugins/cache/dev-digest-ai-marketplace/**)"] } }
+```
+
 ## Owner and licence
 
 Owner: [@HannaPolieva91](https://github.com/HannaPolieva91). MIT. Several skills are adapted from
