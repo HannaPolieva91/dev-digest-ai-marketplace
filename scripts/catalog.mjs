@@ -96,10 +96,13 @@ export function parseChangelog(text) {
   );
 }
 
+/** The plugin folder. On the `stable` branch a source is an object pinned to a commit. */
+export const pluginFolder = ({ source }) => (typeof source === 'string' ? source : source.path).replace(/^\.\//, '');
+
 export function loadMarketplace(root = ROOT) {
   const manifest = readJson(path.join(root, '.claude-plugin/marketplace.json'));
   const plugins = manifest.plugins.map((entry) => {
-    const dir = path.join(root, entry.source);
+    const dir = path.join(root, pluginFolder(entry));
     const optional = (name) => (existsSync(path.join(dir, name)) ? read(path.join(dir, name)) : '');
     return {
       entry,

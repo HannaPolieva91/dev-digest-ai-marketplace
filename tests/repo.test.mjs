@@ -57,3 +57,14 @@ test('the index describes every plugin and keeps bodies next to it', () => {
   for (const entry of entries) assert.ok(readFileSync(path.join(dir, entry.body), 'utf8').length > 0, entry.id);
   rmSync(dir, { recursive: true, force: true });
 });
+
+test('sources pinned to a commit are read like local ones', () => withCopy((dir) => {
+  edit(dir, '.claude-plugin/marketplace.json', (old) => {
+    const manifest = JSON.parse(old);
+    for (const plugin of manifest.plugins) {
+      plugin.source = { source: 'git-subdir', url: 'https://example.com/r.git', path: `plugins/${plugin.name}`, sha: '0'.repeat(40) };
+    }
+    return JSON.stringify(manifest);
+  });
+  assert.deepEqual(checkRepository(dir), []);
+}));

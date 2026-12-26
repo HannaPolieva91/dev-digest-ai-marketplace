@@ -1,7 +1,7 @@
 // Fails when a plugin changed since <base> but its version did not go up.
 // Eval cases are not shipped behaviour, so a change only in evals/ needs no release.
 import { execFileSync } from 'node:child_process';
-import { ROOT, loadMarketplace } from './catalog.mjs';
+import { ROOT, loadMarketplace, pluginFolder } from './catalog.mjs';
 
 const base = process.argv[2];
 if (!/^[0-9a-f]{7,40}$/.test(base ?? '')) throw new Error('Usage: node scripts/check-versions.mjs <base commit>');
@@ -16,7 +16,7 @@ const higher = (a, b) => {
 
 let failed = false;
 for (const { entry, manifest } of loadMarketplace().plugins) {
-  const folder = entry.source.replace(/^\.\//, '');
+  const folder = pluginFolder(entry);
   const changed = git('diff', '--name-only', mergeBase, 'HEAD', '--', folder, `:(exclude)${folder}/evals`).trim();
   if (!changed) continue;
   let before;
