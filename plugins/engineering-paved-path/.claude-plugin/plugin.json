@@ -1,0 +1,23 @@
+{
+  "name": "engineering-paved-path",
+  "displayName": "Engineering Paved Path",
+  "version": "1.0.0",
+  "description": "Shared engineering skills for TypeScript products: React, Next.js, Fastify, architecture, testing, data, contracts, security and diagrams.",
+  "author": {
+    "name": "HannaPolieva91",
+    "url": "https://github.com/HannaPolieva91"
+  },
+  "homepage": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace/tree/main/plugins/engineering-paved-path",
+  "repository": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "best-practices",
+    "typescript",
+    "react",
+    "nextjs",
+    "fastify",
+    "architecture",
+    "testing",
+    "security"
+  ]
+}

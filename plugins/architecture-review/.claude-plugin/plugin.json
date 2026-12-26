@@ -1,0 +1,25 @@
+{
+  "name": "architecture-review",
+  "displayName": "Architecture Review",
+  "version": "1.0.0",
+  "description": "A read-only architecture reviewer that judges a diff against the repository's own architecture docs and the shared architecture skills.",
+  "author": {
+    "name": "HannaPolieva91",
+    "url": "https://github.com/HannaPolieva91"
+  },
+  "homepage": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace/tree/main/plugins/architecture-review",
+  "repository": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "review",
+    "read-only",
+    "layering"
+  ],
+  "dependencies": [
+    {
+      "name": "engineering-paved-path",
+      "version": "^1.0.0"
+    }
+  ]
+}

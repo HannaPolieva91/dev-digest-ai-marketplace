@@ -1,0 +1,34 @@
+{
+  "name": "sdd-engineering",
+  "displayName": "SDD Engineering",
+  "version": "1.0.0",
+  "description": "Spec-driven development workflow: spec, plan, implementation, independent review and an on-demand retrospective.",
+  "author": {
+    "name": "HannaPolieva91",
+    "url": "https://github.com/HannaPolieva91"
+  },
+  "homepage": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace/tree/main/plugins/sdd-engineering",
+  "repository": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "sdd",
+    "spec",
+    "planning",
+    "workflow",
+    "multi-agent"
+  ],
+  "dependencies": [
+    {
+      "name": "engineering-paved-path",
+      "version": "^1.0.0"
+    },
+    {
+      "name": "research-tools",
+      "version": "^1.0.0"
+    },
+    {
+      "name": "architecture-review",
+      "version": "^1.0.0"
+    }
+  ]
+}

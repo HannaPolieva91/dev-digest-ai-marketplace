@@ -1,0 +1,8 @@
+# Every change needs a review from an owner. The ruleset on `main` enforces it.
+*                                   @HannaPolieva91
+/.claude-plugin/                    @HannaPolieva91
+/.github/                           @HannaPolieva91
+/plugins/engineering-paved-path/    @HannaPolieva91
+/plugins/research-tools/            @HannaPolieva91
+/plugins/architecture-review/       @HannaPolieva91
+/plugins/sdd-engineering/           @HannaPolieva91

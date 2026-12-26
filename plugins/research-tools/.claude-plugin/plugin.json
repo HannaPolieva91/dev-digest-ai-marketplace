@@ -1,0 +1,19 @@
+{
+  "name": "research-tools",
+  "displayName": "Research Tools",
+  "version": "1.0.0",
+  "description": "A read-only researcher agent that finds facts in the repository or on the web and reports them with evidence.",
+  "author": {
+    "name": "HannaPolieva91",
+    "url": "https://github.com/HannaPolieva91"
+  },
+  "homepage": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace/tree/main/plugins/research-tools",
+  "repository": "https://github.com/HannaPolieva91/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "read-only",
+    "agent",
+    "discovery"
+  ]
+}
